@@ -1,0 +1,16 @@
+{
+  "name": "giveaway-bot",
+  "version": "1.0.0",
+  "description": "Telegram Giveaway Bot with pre-selected winners",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "node --watch src/bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.67.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
